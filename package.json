@@ -1,0 +1,19 @@
+{
+  "name": "task-management-system",
+  "version": "1.0.0",
+  "description": "Full-stack MERN Task Management System with AI Assistant",
+  "scripts": {
+    "install-all": "cd backend && npm install && cd ../frontend && npm install",
+    "backend": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm run dev",
+    "dev": "echo Please run 'npm run backend' and 'npm run frontend' in separate terminals"
+  },
+  "keywords": [
+    "task-management",
+    "kanban",
+    "mern",
+    "gemini-ai"
+  ],
+  "author": "",
+  "license": "ISC"
+}
